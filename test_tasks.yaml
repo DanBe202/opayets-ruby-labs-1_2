@@ -1,0 +1,33 @@
+{
+  "1": {
+    "title": "Вивчити Ruby",
+    "categories": [
+      "Освіта",
+      "Програмування"
+    ],
+    "priority": "Високий",
+    "due_date": "2026-06-15",
+    "estimated_hours": 8,
+    "completed": true
+  },
+  "2": {
+    "title": "Купити продукти",
+    "categories": [
+      "Побут"
+    ],
+    "priority": "Середній",
+    "due_date": "2026-06-04",
+    "estimated_hours": 2,
+    "completed": false
+  },
+  "3": {
+    "title": "Написати звіт",
+    "categories": [
+      "Робота"
+    ],
+    "priority": "Високий",
+    "due_date": "2026-06-05",
+    "estimated_hours": 5,
+    "completed": false
+  }
+}

@@ -53,6 +53,7 @@ class TaskManager
 
   def load_from_json(filename)
     return false unless File.exist?(filename)
+
     raw_data = JSON.parse(File.read(filename), symbolize_names: true)
 
     @collection = {}
@@ -75,6 +76,7 @@ class TaskManager
 
   def load_from_yaml(filename)
     return false unless File.exist?(filename)
+
     data = YAML.load_file(filename, permitted_classes: [Task, Symbol, Date])
     if data.is_a?(Hash)
       @collection = data
@@ -83,6 +85,8 @@ class TaskManager
     end
     false
   rescue StandardError => e
+    puts "Error parsing YAML file: #{e.message}"
     false
   end
+
 end

@@ -1,50 +1,31 @@
-{
-  "1": {
-    "id": 1,
-    "title": "First",
-    "categories": [
-      "df",
-      "new one"
-    ],
-    "priority": "Низький",
-    "due_date": "3000-10-10",
-    "estimated_hours": 0,
-    "completed": true
-  },
-  "2": {
-    "id": 2,
-    "title": "Second",
-    "categories": [
-      "Second one",
-      "Foff",
-      "New second",
-      "6"
-    ],
-    "priority": "Низький",
-    "due_date": "3000-10-10",
-    "estimated_hours": 0,
-    "completed": true
-  },
-  "4": {
-    "id": 4,
-    "title": "4",
-    "categories": [
-
-    ],
-    "priority": "Середній",
-    "due_date": "3000-10-10",
-    "estimated_hours": 0,
-    "completed": false
-  },
-  "5": {
-    "id": 5,
-    "title": "Classses2",
-    "categories": [
-      "classs2"
-    ],
-    "priority": "Високий",
-    "due_date": "2026-12-12",
-    "estimated_hours": 13,
-    "completed": false
-  }
-}
+---
+1: !ruby/object:Task
+  id: 1
+  title: First
+  categories:
+  - Oooh no
+  - new one
+  priority: Низький
+  due_date: '3000-10-10'
+  estimated_hours: 0
+  completed: true
+2: !ruby/object:Task
+  id: 2
+  title: Second
+  categories:
+  - Second one
+  - Foff
+  - New second
+  - '6'
+  priority: Низький
+  due_date: '3000-10-10'
+  estimated_hours: 0
+  completed: true
+4: !ruby/object:Task
+  id: 4
+  title: '4'
+  categories: []
+  priority: Середній
+  due_date: '3000-10-10'
+  estimated_hours: 0
+  completed: false
